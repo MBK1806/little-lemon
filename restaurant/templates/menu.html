@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section>
+  <article>
+    <h1>Menu</h1>
+    <div class="column">
+      {% for item in menu %}
+      <p>
+        <a href="{% url 'restaurant:menu_item' pk=item.pk %}">{{ item.name }}</a>
+        <span class="menu-price">${{ item.price|floatformat:2 }}</span>
+      </p>
+      {% empty %}
+      <p>No menu items yet.</p>
+      {% endfor %}
+    </div>
+  </article>
+</section>
+{% endblock %}
