@@ -117,4 +117,4 @@ Also set `ALLOWED_HOSTS` in `littlelemon/settings.py` before deploying.
 ## Notes
 
 - The database (`db.sqlite3`), virtual environment, and uploaded media files are not stored in the repository. Each person who clones the project creates their own database with the steps above.
-- Static images used by the templates live in `restaurant/static/img/`.
+
